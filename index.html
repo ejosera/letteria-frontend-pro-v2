@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Busca la palabra de 5 letras con la mayor puntuación</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <p id="devModeLabel"></p>
+
+  <h1 class="title">Letteria</h1>
+  <p class="subtitle">Encuentra la palabra de 5 letras con la mayor puntuación.</p>
+  <div class="container">
+    <h1>Juego de palabras en español</h1>
+    <h3>Los valores de las letras hoy</h3>
+    <div id="letterValues" class="letter-values"></div>
+    <div id="gameStatus">
+      <p>Intentos restantes: <span id="attemptsLeft"></span></p>
+      <p>Mejor puntuación hoy: <span id="bestScore"></span></p>
+    </div>
+
+
+    <p>Introduce una palabra española de 5 letras:</p>
+
+    <input
+      id="wordInput"
+      type="text"
+      maxlength="5"
+      placeholder="CASAS"
+    />
+
+    <button id="submitBtn">Calcular Puntuación</button>
+
+    <div id="result"></div>
+    <!-- Share result via WhatsApp -->
+    <br>
+    <div id="shareContainer" style="display: none;">
+      <a id="whatsappShare" href="#" target="_blank" aria-label="Share on WhatsApp">
+        📤 Comparte en WhatsApp.
+      </a>
+    </div>
+
+  </div>
+
+  
+
+  <script src="app.js"></script>
+</body>
+</html>
